@@ -1,0 +1,88 @@
+
+╔══════════════════════════════════════════════════════════════════╗
+║                    PANDUAN ANOTASI ABSA                        ║
+║        Aspect-Based Sentiment Analysis — Ulasan EWA            ║
+╚══════════════════════════════════════════════════════════════════╝
+
+PRINSIP UMUM:
+─────────────
+1. Baca ulasan secara KESELURUHAN sebelum memberi label.
+2. Identifikasi aspek layanan yang DIBICARAKAN (bukan hanya disebutkan).
+3. Tentukan sentimen berdasarkan KONTEKS, bukan hanya kata kunci.
+4. Jika ulasan membahas >1 aspek, PECAH menjadi beberapa baris.
+5. Jika ragu antara dua label, pilih yang paling dominan.
+
+═══════════════════════════════════════════════════════════════════
+KATEGORI ASPEK (isi kolom 'aspect_category'):
+═══════════════════════════════════════════════════════════════════
+
+[KP] KECEPATAN PENCAIRAN
+  → Waktu proses pencairan gaji ke rekening
+  → Contoh: "cairnya cepat banget", "sudah 3 hari belum masuk"
+  → BUKAN: kecepatan loading aplikasi (itu KS)
+
+[BP] BIAYA/POTONGAN
+  → Biaya layanan, potongan gaji, fee transaksi
+  → Contoh: "potongannya mahal", "biaya admin terjangkau"
+  → Termasuk: perbandingan harga antar layanan
+
+[KPG] KEMUDAHAN PENGGUNAAN
+  → UI/UX, navigasi, proses registrasi, fitur aplikasi
+  → Contoh: "mudah dipakai", "registrasi ribet", "tampilan bagus"
+  → Termasuk: proses daftar, verifikasi, KYC
+
+[CS] CUSTOMER SERVICE
+  → Layanan pelanggan, respon admin, penanganan keluhan
+  → Contoh: "cs ramah", "admin tidak merespon", "keluhan ditanggapi"
+  → BUKAN: fitur chat di aplikasi (itu KPG)
+
+[KS] KEANDALAN SISTEM
+  → Stabilitas teknis, bug, error, crash, performa
+  → Contoh: "sering error", "aplikasi lancar", "force close terus"
+  → Termasuk: masalah login, loading, update gagal
+
+═══════════════════════════════════════════════════════════════════
+LABEL SENTIMEN (isi kolom 'sentiment'):
+═══════════════════════════════════════════════════════════════════
+
+[Positif] → Penilaian BAIK/PUAS terhadap aspek
+  → "pencairan cepat", "mudah digunakan", "cs responsif"
+
+[Negatif] → Penilaian BURUK/TIDAK PUAS terhadap aspek
+  → "lama sekali", "mahal banget", "sering crash"
+
+[Netral]  → Penilaian CAMPURAN atau TIDAK JELAS
+  → "biaya standar", "lumayan lah", "cukup oke"
+  → Catatan Pontiki: netral = sedikit positif ATAU sedikit negatif,
+    BUKAN berarti objektif/tanpa opini
+
+═══════════════════════════════════════════════════════════════════
+ATURAN KHUSUS:
+═══════════════════════════════════════════════════════════════════
+
+1. ULASAN MULTI-ASPEK:
+   Ulasan: "pencairan cepat tapi potongannya mahal"
+   → Baris 1: aspect=KP, sentiment=Positif
+   → Baris 2: aspect=BP, sentiment=Negatif
+   (Duplikasi baris, isi aspek dan sentimen berbeda)
+
+2. ASPEK IMPLISIT:
+   Ulasan: "lama banget" → aspect=KP, sentiment=Negatif
+   (Meskipun kata "pencairan" tidak disebutkan, konteks EWA
+    menunjukkan ini tentang kecepatan pencairan)
+
+3. ULASAN TANPA ASPEK JELAS:
+   Ulasan: "bagus", "mantap", "jelek"
+   → Jika tidak bisa ditentukan aspeknya, LEWATI (jangan dilabeli)
+   → Tulis di kolom notes: "tidak ada aspek spesifik"
+
+4. SARKASME/IRONI:
+   Ulasan: "wah bagus ya, 3 hari baru cair"
+   → aspect=KP, sentiment=Negatif (sarkastik)
+   → Tulis di kolom notes: "sarkasme"
+
+5. RATING vs SENTIMEN:
+   Rating bintang BUKAN penentu sentimen aspek.
+   Bisa saja rating 5 tapi ada aspek negatif:
+   "⭐5 - bagus tapi potongan agak mahal"
+   → aspect=BP, sentiment=Negatif

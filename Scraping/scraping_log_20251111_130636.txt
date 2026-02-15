@@ -1,0 +1,317 @@
+[2025-11-11 13:06:36] ======================================================================
+[2025-11-11 13:06:36] SCRAPING DIMULAI
+[2025-11-11 13:06:36] Target Total: 50,000 reviews
+[2025-11-11 13:06:36] Waktu Mulai: 2025-11-11 13:06:36
+[2025-11-11 13:06:36] ======================================================================
+[2025-11-11 13:06:36] 
+======================================================================
+[2025-11-11 13:06:36] FASE 1: SCRAPING APPS 1-16 (PRIORITAS TINGGI)
+[2025-11-11 13:06:36] Strategi: Habiskan semua reviews dari setiap aplikasi
+[2025-11-11 13:06:36] ======================================================================
+[2025-11-11 13:06:36] 
+[1/16] Processing: Gadjian
+[2025-11-11 13:06:36] 
+======================================================================
+[2025-11-11 13:06:36] SCRAPING: Gadjian (ID: com.gadjian.gadjianku)
+[2025-11-11 13:06:36] ======================================================================
+[2025-11-11 13:06:36]   ℹ Info Aplikasi:
+[2025-11-11 13:06:36]     - Title: GadjianKu - Aplikasi Karyawan
+[2025-11-11 13:06:36]     - Rating: 3.84/5.0
+[2025-11-11 13:06:36]     - Total Ratings: 406
+[2025-11-11 13:06:36]     - Total Reviews: 245
+[2025-11-11 13:06:36]     - Installs: 50.000+
+[2025-11-11 13:06:39]   ✓ Tidak ada review lagi (total: 147)
+[2025-11-11 13:06:39]   ✓ Berhasil: 147 reviews dari Gadjian
+[2025-11-11 13:06:39]   → Total terkumpul sejauh ini: 147 reviews
+[2025-11-11 13:06:39]   → Progress: 0.3% dari target
+[2025-11-11 13:06:39]   ⏳ Menunggu 5 detik sebelum app berikutnya...
+[2025-11-11 13:06:44] 
+[2/16] Processing: Gajiku
+[2025-11-11 13:06:44] 
+======================================================================
+[2025-11-11 13:06:44] SCRAPING: Gajiku (ID: com.gajiku.app)
+[2025-11-11 13:06:44] ======================================================================
+[2025-11-11 13:06:44]   ℹ Info Aplikasi:
+[2025-11-11 13:06:44]     - Title: Gajiku
+[2025-11-11 13:06:44]     - Rating: 2.12/5.0
+[2025-11-11 13:06:44]     - Total Ratings: 399
+[2025-11-11 13:06:44]     - Total Reviews: 290
+[2025-11-11 13:06:44]     - Installs: 10.000+
+[2025-11-11 13:06:48]   ✓ Tidak ada review lagi (total: 271)
+[2025-11-11 13:06:48]   ✓ Berhasil: 271 reviews dari Gajiku
+[2025-11-11 13:06:48]   → Total terkumpul sejauh ini: 418 reviews
+[2025-11-11 13:06:48]   → Progress: 0.8% dari target
+[2025-11-11 13:06:48]   ⏳ Menunggu 5 detik sebelum app berikutnya...
+[2025-11-11 13:06:53] 
+[3/16] Processing: Wagely
+[2025-11-11 13:06:53] 
+======================================================================
+[2025-11-11 13:06:53] SCRAPING: Wagely (ID: com.wagely.android)
+[2025-11-11 13:06:53] ======================================================================
+[2025-11-11 13:06:54]   ℹ Info Aplikasi:
+[2025-11-11 13:06:54]     - Title: wagely
+[2025-11-11 13:06:54]     - Rating: 3.56/5.0
+[2025-11-11 13:06:54]     - Total Ratings: 2,607
+[2025-11-11 13:06:54]     - Total Reviews: 955
+[2025-11-11 13:06:54]     - Installs: 100.000+
+[2025-11-11 13:07:05]   ✓ Tidak ada review lagi (total: 916)
+[2025-11-11 13:07:05]   ✓ Berhasil: 916 reviews dari Wagely
+[2025-11-11 13:07:05]   → Total terkumpul sejauh ini: 1,334 reviews
+[2025-11-11 13:07:05]   → Progress: 2.7% dari target
+[2025-11-11 13:07:05]   ⏳ Menunggu 5 detik sebelum app berikutnya...
+[2025-11-11 13:07:10] 
+[4/16] Processing: GajiGesa
+[2025-11-11 13:07:10] 
+======================================================================
+[2025-11-11 13:07:10] SCRAPING: GajiGesa (ID: com.gajigesanative)
+[2025-11-11 13:07:10] ======================================================================
+[2025-11-11 13:07:11]   ℹ Info Aplikasi:
+[2025-11-11 13:07:11]     - Title: GajiGesa: Akses Gaji Fleksibel
+[2025-11-11 13:07:11]     - Rating: 4.30/5.0
+[2025-11-11 13:07:11]     - Total Ratings: 956
+[2025-11-11 13:07:11]     - Total Reviews: 501
+[2025-11-11 13:07:11]     - Installs: 50.000+
+[2025-11-11 13:07:18]   ✓ Tidak ada review lagi (total: 469)
+[2025-11-11 13:07:18]   ✓ Berhasil: 469 reviews dari GajiGesa
+[2025-11-11 13:07:18]   → Total terkumpul sejauh ini: 1,803 reviews
+[2025-11-11 13:07:18]   → Progress: 3.6% dari target
+[2025-11-11 13:07:18]   ⏳ Menunggu 5 detik sebelum app berikutnya...
+[2025-11-11 13:07:23] 
+[5/16] Processing: Mekari Flex
+[2025-11-11 13:07:23] 
+======================================================================
+[2025-11-11 13:07:23] SCRAPING: Mekari Flex (ID: com.mekari.flex)
+[2025-11-11 13:07:23] ======================================================================
+[2025-11-11 13:07:23]   ℹ Info Aplikasi:
+[2025-11-11 13:07:23]     - Title: Mekari Flex
+[2025-11-11 13:07:23]     - Rating: 4.54/5.0
+[2025-11-11 13:07:23]     - Total Ratings: 2,988
+[2025-11-11 13:07:23]     - Total Reviews: 1,060
+[2025-11-11 13:07:23]     - Installs: 100.000+
+[2025-11-11 13:07:37]   ✓ Tidak ada review lagi (total: 1,005)
+[2025-11-11 13:07:37]   ✓ Berhasil: 1,005 reviews dari Mekari Flex
+[2025-11-11 13:07:37]   → Total terkumpul sejauh ini: 2,808 reviews
+[2025-11-11 13:07:37]   → Progress: 5.6% dari target
+[2025-11-11 13:07:37]   ⏳ Menunggu 5 detik sebelum app berikutnya...
+[2025-11-11 13:07:42] 
+[6/16] Processing: PayWatch
+[2025-11-11 13:07:42] 
+======================================================================
+[2025-11-11 13:07:42] SCRAPING: PayWatch (ID: my.paywatchglobal.paywatch)
+[2025-11-11 13:07:42] ======================================================================
+[2025-11-11 13:07:42]   ℹ Info Aplikasi:
+[2025-11-11 13:07:42]     - Title: Paywatch Global
+[2025-11-11 13:07:42]     - Rating: 4.61/5.0
+[2025-11-11 13:07:42]     - Total Ratings: 6,027
+[2025-11-11 13:07:42]     - Total Reviews: 240
+[2025-11-11 13:07:42]     - Installs: 50.000+
+[2025-11-11 13:07:46]   ✓ Tidak ada review lagi (total: 240)
+[2025-11-11 13:07:46]   ✓ Berhasil: 240 reviews dari PayWatch
+[2025-11-11 13:07:46]   → Total terkumpul sejauh ini: 3,048 reviews
+[2025-11-11 13:07:46]   → Progress: 6.1% dari target
+[2025-11-11 13:07:46]   ⏳ Menunggu 5 detik sebelum app berikutnya...
+[2025-11-11 13:07:51] 
+[7/16] Processing: Saldoo
+[2025-11-11 13:07:51] 
+======================================================================
+[2025-11-11 13:07:51] SCRAPING: Saldoo (ID: com.saldoo.saldooapp)
+[2025-11-11 13:07:51] ======================================================================
+[2025-11-11 13:07:52]   ℹ Info Aplikasi:
+[2025-11-11 13:07:52]     - Title: Saldoo
+[2025-11-11 13:07:52]     - Rating: 5.00/5.0
+[2025-11-11 13:07:52]     - Total Ratings: 5
+[2025-11-11 13:07:52]     - Total Reviews: 3
+[2025-11-11 13:07:52]     - Installs: 500+
+[2025-11-11 13:07:54]   ✓ Tidak ada review lagi (total: 1)
+[2025-11-11 13:07:54]   ✓ Berhasil: 1 reviews dari Saldoo
+[2025-11-11 13:07:54]   → Total terkumpul sejauh ini: 3,049 reviews
+[2025-11-11 13:07:54]   → Progress: 6.1% dari target
+[2025-11-11 13:07:54]   ⏳ Menunggu 5 detik sebelum app berikutnya...
+[2025-11-11 13:07:59] 
+[8/16] Processing: Ayo Kasbon
+[2025-11-11 13:07:59] 
+======================================================================
+[2025-11-11 13:07:59] SCRAPING: Ayo Kasbon (ID: com.kasbon.id)
+[2025-11-11 13:07:59] ======================================================================
+[2025-11-11 13:07:59]   ℹ Info Aplikasi:
+[2025-11-11 13:07:59]     - Title: Ayo Kasbon
+[2025-11-11 13:07:59]     - Rating: 2.76/5.0
+[2025-11-11 13:07:59]     - Total Ratings: 70
+[2025-11-11 13:07:59]     - Total Reviews: 49
+[2025-11-11 13:07:59]     - Installs: 10.000+
+[2025-11-11 13:08:01]   ✓ Tidak ada review lagi (total: 48)
+[2025-11-11 13:08:01]   ✓ Berhasil: 48 reviews dari Ayo Kasbon
+[2025-11-11 13:08:01]   → Total terkumpul sejauh ini: 3,097 reviews
+[2025-11-11 13:08:01]   → Progress: 6.2% dari target
+[2025-11-11 13:08:01]   ⏳ Menunggu 5 detik sebelum app berikutnya...
+[2025-11-11 13:08:06] 
+[9/16] Processing: Workay
+[2025-11-11 13:08:06] 
+======================================================================
+[2025-11-11 13:08:06] SCRAPING: Workay (ID: com.workay)
+[2025-11-11 13:08:06] ======================================================================
+[2025-11-11 13:08:07]   ℹ Info Aplikasi:
+[2025-11-11 13:08:07]     - Title: Workay: Gaji Instan & Rewards
+[2025-11-11 13:08:07]     - Rating: 4.80/5.0
+[2025-11-11 13:08:07]     - Total Ratings: 54
+[2025-11-11 13:08:07]     - Total Reviews: 44
+[2025-11-11 13:08:07]     - Installs: 1.000+
+[2025-11-11 13:08:09]   ✓ Tidak ada review lagi (total: 40)
+[2025-11-11 13:08:09]   ✓ Berhasil: 40 reviews dari Workay
+[2025-11-11 13:08:09]   → Total terkumpul sejauh ini: 3,137 reviews
+[2025-11-11 13:08:09]   → Progress: 6.3% dari target
+[2025-11-11 13:08:09]   ⏳ Menunggu 5 detik sebelum app berikutnya...
+[2025-11-11 13:08:14] 
+[10/16] Processing: Fortuna
+[2025-11-11 13:08:14] 
+======================================================================
+[2025-11-11 13:08:14] SCRAPING: Fortuna (ID: app.fortuna.venteny)
+[2025-11-11 13:08:14] ======================================================================
+[2025-11-11 13:08:14]   ℹ Info Aplikasi:
+[2025-11-11 13:08:14]     - Title: VENTENY
+[2025-11-11 13:08:14]     - Rating: 3.60/5.0
+[2025-11-11 13:08:14]     - Total Ratings: 900
+[2025-11-11 13:08:14]     - Total Reviews: 768
+[2025-11-11 13:08:14]     - Installs: 50.000+
+[2025-11-11 13:08:23]   ✓ Tidak ada review lagi (total: 664)
+[2025-11-11 13:08:23]   ✓ Berhasil: 664 reviews dari Fortuna
+[2025-11-11 13:08:23]   → Total terkumpul sejauh ini: 3,801 reviews
+[2025-11-11 13:08:23]   → Progress: 7.6% dari target
+[2025-11-11 13:08:23]   ⏳ Menunggu 5 detik sebelum app berikutnya...
+[2025-11-11 13:08:28] 
+[11/16] Processing: Kini
+[2025-11-11 13:08:28] 
+======================================================================
+[2025-11-11 13:08:28] SCRAPING: Kini (ID: com.kini.app)
+[2025-11-11 13:08:28] ======================================================================
+[2025-11-11 13:08:29]   ℹ Info Aplikasi:
+[2025-11-11 13:08:29]     - Title: KINI
+[2025-11-11 13:08:29]     - Rating: 3.71/5.0
+[2025-11-11 13:08:29]     - Total Ratings: 444
+[2025-11-11 13:08:29]     - Total Reviews: 345
+[2025-11-11 13:08:29]     - Installs: 10.000+
+[2025-11-11 13:08:33]   ✓ Tidak ada review lagi (total: 314)
+[2025-11-11 13:08:33]   ✓ Berhasil: 314 reviews dari Kini
+[2025-11-11 13:08:33]   → Total terkumpul sejauh ini: 4,115 reviews
+[2025-11-11 13:08:33]   → Progress: 8.2% dari target
+[2025-11-11 13:08:33]   ⏳ Menunggu 5 detik sebelum app berikutnya...
+[2025-11-11 13:08:38] 
+[12/16] Processing: PayUung
+[2025-11-11 13:08:38] 
+======================================================================
+[2025-11-11 13:08:38] SCRAPING: PayUung (ID: com.payuung)
+[2025-11-11 13:08:38] ======================================================================
+[2025-11-11 13:08:39]   ℹ Info Aplikasi:
+[2025-11-11 13:08:39]     - Title: Payuung Pribadi
+[2025-11-11 13:08:39]     - Rating: 4.72/5.0
+[2025-11-11 13:08:39]     - Total Ratings: 47
+[2025-11-11 13:08:39]     - Total Reviews: 31
+[2025-11-11 13:08:39]     - Installs: 1.000+
+[2025-11-11 13:08:41]   ✓ Tidak ada review lagi (total: 18)
+[2025-11-11 13:08:41]   ✓ Berhasil: 18 reviews dari PayUung
+[2025-11-11 13:08:41]   → Total terkumpul sejauh ini: 4,133 reviews
+[2025-11-11 13:08:41]   → Progress: 8.3% dari target
+[2025-11-11 13:08:41]   ⏳ Menunggu 5 detik sebelum app berikutnya...
+[2025-11-11 13:08:46] 
+[13/16] Processing: DuluIn
+[2025-11-11 13:08:46] 
+======================================================================
+[2025-11-11 13:08:46] SCRAPING: DuluIn (ID: com.duluin.duluin_gajian_app)
+[2025-11-11 13:08:46] ======================================================================
+[2025-11-11 13:08:46]   ℹ Info Aplikasi:
+[2025-11-11 13:08:46]     - Title: Duluin Gajian
+[2025-11-11 13:08:46]     - Rating: 3.26/5.0
+[2025-11-11 13:08:46]     - Total Ratings: 314
+[2025-11-11 13:08:46]     - Total Reviews: 196
+[2025-11-11 13:08:46]     - Installs: 10.000+
+[2025-11-11 13:08:48]   ✓ Tidak ada review lagi (total: 191)
+[2025-11-11 13:08:48]   ✓ Berhasil: 191 reviews dari DuluIn
+[2025-11-11 13:08:48]   → Total terkumpul sejauh ini: 4,324 reviews
+[2025-11-11 13:08:48]   → Progress: 8.6% dari target
+[2025-11-11 13:08:48]   ⏳ Menunggu 5 detik sebelum app berikutnya...
+[2025-11-11 13:08:53] 
+[14/16] Processing: Joob
+[2025-11-11 13:08:53] 
+======================================================================
+[2025-11-11 13:08:53] SCRAPING: Joob (ID: asia.joob.ewa)
+[2025-11-11 13:08:53] ======================================================================
+[2025-11-11 13:08:54]   ℹ Info Aplikasi:
+[2025-11-11 13:08:54]     - Title: Gajiya
+[2025-11-11 13:08:54]     - Rating: 5.00/5.0
+[2025-11-11 13:08:54]     - Total Ratings: 9
+[2025-11-11 13:08:54]     - Total Reviews: 8
+[2025-11-11 13:08:54]     - Installs: 100+
+[2025-11-11 13:08:56]   ✓ Tidak ada review lagi (total: 8)
+[2025-11-11 13:08:56]   ✓ Berhasil: 8 reviews dari Joob
+[2025-11-11 13:08:56]   → Total terkumpul sejauh ini: 4,332 reviews
+[2025-11-11 13:08:56]   → Progress: 8.7% dari target
+[2025-11-11 13:08:56]   ⏳ Menunggu 5 detik sebelum app berikutnya...
+[2025-11-11 13:09:01] 
+[15/16] Processing: GreatDay Benefits
+[2025-11-11 13:09:01] 
+======================================================================
+[2025-11-11 13:09:01] SCRAPING: GreatDay Benefits (ID: com.greatday.benefits)
+[2025-11-11 13:09:01] ======================================================================
+[2025-11-11 13:09:01]   ℹ Info Aplikasi:
+[2025-11-11 13:09:01]     - Title: Benefits by GreatDay
+[2025-11-11 13:09:01]     - Rating: 4.00/5.0
+[2025-11-11 13:09:01]     - Total Ratings: 309
+[2025-11-11 13:09:01]     - Total Reviews: 183
+[2025-11-11 13:09:01]     - Installs: 10.000+
+[2025-11-11 13:09:04]   ✓ Tidak ada review lagi (total: 172)
+[2025-11-11 13:09:04]   ✓ Berhasil: 172 reviews dari GreatDay Benefits
+[2025-11-11 13:09:04]   → Total terkumpul sejauh ini: 4,504 reviews
+[2025-11-11 13:09:04]   → Progress: 9.0% dari target
+[2025-11-11 13:09:04]   ⏳ Menunggu 5 detik sebelum app berikutnya...
+[2025-11-11 13:09:09] 
+[16/16] Processing: Gajian Duluan
+[2025-11-11 13:09:09] 
+======================================================================
+[2025-11-11 13:09:09] SCRAPING: Gajian Duluan (ID: elsa.idekuliner.gajianduluan)
+[2025-11-11 13:09:09] ======================================================================
+[2025-11-11 13:09:09]   ℹ Info Aplikasi:
+[2025-11-11 13:09:09]     - Title: Gajian Duluan
+[2025-11-11 13:09:09]     - Rating: 2.58/5.0
+[2025-11-11 13:09:09]     - Total Ratings: 263
+[2025-11-11 13:09:09]     - Total Reviews: 168
+[2025-11-11 13:09:09]     - Installs: 10.000+
+[2025-11-11 13:09:11]   ✓ Tidak ada review lagi (total: 163)
+[2025-11-11 13:09:11]   ✓ Berhasil: 163 reviews dari Gajian Duluan
+[2025-11-11 13:09:11]   → Total terkumpul sejauh ini: 4,667 reviews
+[2025-11-11 13:09:11]   → Progress: 9.3% dari target
+[2025-11-11 13:09:11] 
+======================================================================
+[2025-11-11 13:09:11] FASE 2: SCRAPING APP 17 (KREDIVO)
+[2025-11-11 13:09:11] Strategi: Ambil 45,333 reviews untuk mencapai target 50,000
+[2025-11-11 13:09:11] ======================================================================
+[2025-11-11 13:09:11] 
+[17/17] Processing: Kredivo
+[2025-11-11 13:09:11] 
+======================================================================
+[2025-11-11 13:09:11] SCRAPING: Kredivo (ID: com.finaccel.android)
+[2025-11-11 13:09:11] ======================================================================
+[2025-11-11 13:09:11]   ℹ Info Aplikasi:
+[2025-11-11 13:09:11]     - Title: Kredivo - Paylater & Pinjaman
+[2025-11-11 13:09:11]     - Rating: 4.79/5.0
+[2025-11-11 13:09:11]     - Total Ratings: 4,488,068
+[2025-11-11 13:09:11]     - Total Reviews: 1,709,372
+[2025-11-11 13:09:11]     - Installs: 50.000.000+
+[2025-11-11 13:19:11]   ✓ Target 45,333 reviews tercapai
+[2025-11-11 13:19:12]   ✓ Berhasil: 45,333 reviews dari Kredivo
+[2025-11-11 13:19:12]   → Total akhir: 50,000 reviews
+[2025-11-11 13:19:12] 
+======================================================================
+[2025-11-11 13:19:12] MENGGABUNGKAN & MENYIMPAN DATA...
+[2025-11-11 13:19:12] ======================================================================
+[2025-11-11 13:19:12]   ⚙ Menambahkan kolom metadata...
+[2025-11-11 13:19:12]   🔍 Memeriksa duplikasi...
+[2025-11-11 13:19:12]   ✓ Tidak ada duplikat
+[2025-11-11 13:19:12]   💾 Menyimpan ke file: EWA_Reviews_Dataset_20251111_130636.xlsx
+[2025-11-11 13:19:42]   ✅ File berhasil disimpan!
+[2025-11-11 13:19:42] 
+======================================================================
+[2025-11-11 13:19:42] SCRAPING BERHASIL DISELESAIKAN
+[2025-11-11 13:19:42] Total Reviews: 50,000
+[2025-11-11 13:19:42] Output File: EWA_Reviews_Dataset_20251111_130636.xlsx
+[2025-11-11 13:19:42] Waktu Selesai: 2025-11-11 13:19:42
+[2025-11-11 13:19:42] ======================================================================

@@ -1,0 +1,9 @@
+Tahap,Sebelum,Dihapus,Sesudah,Persentase Dihapus
+Duplikat reviewId,2362,0,2362,0.00%
+Duplikat konten per app,2362,468,1894,19.81%
+Ulasan kosong/null,1894,0,1894,0.00%
+Hanya emotikon/simbol,1894,11,1883,0.58%
+Ulasan < 3 kata,1883,426,1457,22.62%
+Bahasa non-Indonesia,1457,114,1343,7.82%
+Ulasan spam,1343,14,1329,1.04%
+Di luar rentang 5 tahun,1329,68,1261,5.12%
